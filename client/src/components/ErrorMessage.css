@@ -1,0 +1,9 @@
+.error-message {
+    height: 40px;
+}
+
+.error-message p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
